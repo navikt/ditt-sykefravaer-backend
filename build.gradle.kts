@@ -26,7 +26,7 @@ val tokenSupportVersion = "6.0.12"
 val logstashLogbackEncoderVersion = "9.0"
 val kotestVersion = "6.2.7"
 val inntektsmeldingKontraktVersion = "2026.04.15-10-22-eb2ae"
-val sykepengesoknadKafkaVersion = "2026.12.01-12.16-ac10e943"
+val sykepengesoknadKafkaVersion = "2026.12.02-12.38-6abf18c9"
 val mockWebServerVersion = "5.5.1"
 
 dependencies {
