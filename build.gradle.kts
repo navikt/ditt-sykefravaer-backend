@@ -25,7 +25,7 @@ val testContainersVersion = "2.0.5"
 val tokenSupportVersion = "6.0.12"
 val logstashLogbackEncoderVersion = "9.0"
 val kotestVersion = "6.2.7"
-val inntektsmeldingKontraktVersion = "2026.04.15-10-22-eb2ae"
+val inntektsmeldingKontraktVersion = "2026.11.30-08-47-489ba"
 val sykepengesoknadKafkaVersion = "2026.12.02-12.38-6abf18c9"
 val mockWebServerVersion = "5.5.1"
 
